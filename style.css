@@ -1,0 +1,36 @@
+html {
+    font-family: sans-serif;
+}
+
+body {
+    background-color: rgb(56, 57, 71);
+    color: white;
+    width: 50%;
+    max-width: 800px;
+    min-width: 480px;
+    margin: 0 auto;
+}
+
+.form input[type="number"] {
+    width: 200px;
+}
+
+.lastResult {
+    color: white;
+}
+
+#title, #description {
+    text-align: center; 
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-top: 2px solid #514f70ff;
+    padding: 25px 0;
+}
+
+.resultParas {
+    border-top: 2px solid #514f70ff;
+}

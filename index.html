@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number Guessing Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <script src="main.js" defer></script>
+    <h1 id="title">Guess The Number</h1>
+
+    <p id="description">
+        Guess the random number generated from 1 to 100. Try to guess it in 6 guesses or lower. 
+        We'll tell you if your guess should be lower or higher.
+    </p>
+
+    <div class="form">
+        <label for="guessEnter">Enter a guess:</label>
+        <input
+          type="number"
+          min="1"
+          max="100"
+          required
+          id="guessEnter"
+          class="guessEnter" />
+          <input type="submit" value="Submit guess" class="guessSubmit" />
+    </div>
+
+    <div class="resultParas">
+        <p class="guesses"></p>
+        <p class="result"></p>
+    </div>
+</body>
+</html>
